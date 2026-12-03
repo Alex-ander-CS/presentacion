@@ -7,6 +7,10 @@ use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 
+/**
+ * @property-read int $products_count
+ */
+
 class ProductCategory extends Model
 {
     /** @use HasFactory<ProductCategoryFactory> */

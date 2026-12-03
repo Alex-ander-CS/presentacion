@@ -384,4 +384,11 @@ Route::middleware(['auth', 'verified', 'role:paciente'])
         Route::get('recetas', [PatientPortalController::class, 'prescriptions'])->name('prescriptions');
     });
 
+    Route::get('/swagger', function () {
+
+    abort_unless(app()->environment('local'), 404);
+
+    return view('swagger');
+
+})->name('swagger');
 require __DIR__.'/settings.php';
